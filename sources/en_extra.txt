@@ -12,7 +12,7 @@
 # 只收純英文字母（可以有 '）：App 的英文鍵盤打數字、符號會直接送出，含數字的型號打不出來
 # 新詞雷達（radar/discover.py --en-apply）每週把中文句子裡夾的新英文字加到檔尾（分數先給 3347）；
 # 審核時不要的字可以移到下面這行（空白分隔），以後就不會再列
-# 不收：XDGEE Teentop hihihihehehe iamshana hvariables psychohero LL VV Re INMU Japandrama Marle ProMax abianisbitch allin laptic peko pinkbest qrcode tsukiji yokann Avier REDRED
+# 不收：XDGEE Teentop hihihihehehe iamshana hvariables psychohero LL VV Re INMU Japandrama Marle ProMax abianisbitch allin laptic peko pinkbest qrcode tsukiji yokann Avier REDRED yy abcd yz
 
 [display]
 OK
@@ -5970,3 +5970,20 @@ Asmongold	3347
 Efira	3347
 Himes	3347
 Reinsve	3347
+# 新詞雷達 2026-12-20
+RDJ	3347
+TVA	3347
+AWS	3347
+KBS	3347
+TSLA	3347
+CRWV	3347
+skydive	3347
+Kobo	3347
+MISAMO	3347
+neocloud	3347
+QwQ	3347
+LinePay	3347
+YTER	3347
+Zendaya	3347
+milet	3347
+ScreenX	3347
